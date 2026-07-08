@@ -1,0 +1,63 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin theme editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
+{
+  "sections": {
+    "main-collection-header": {
+      "type": "main-collection-header",
+      "blocks": {
+        "header": {
+          "type": "header",
+          "settings": {
+            "header_tag": "h1"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+          }
+        }
+      },
+      "block_order": [
+        "header",
+        "description"
+      ],
+      "settings": {
+        "show_top_divider": false,
+        "divider_color_scheme": "scheme-2",
+        "color_scheme": "accent",
+        "image_dt": "{{ collection.image }}",
+        "overlay_dt": "",
+        "height_dt": 25,
+        "horizontal_alignment_dt": "center",
+        "vertical_alignment_dt": "center",
+        "overlay_mob": "",
+        "height_mob": 25,
+        "horizontal_alignment_mob": "center",
+        "vertical_alignment_mob": "center"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "settings": {
+        "products_per_page": 8,
+        "columns_desktop": 4,
+        "enable_filtering": true,
+        "enable_sorting": true,
+        "show_top_divider": false,
+        "divider_color_scheme": "",
+        "color_scheme": ""
+      }
+    }
+  },
+  "order": [
+    "main-collection-header",
+    "main-collection"
+  ]
+}

@@ -1,0 +1,43 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-cart": {
+      "type": "main-cart",
+      "blocks": {
+        "subtotal": {
+          "type": "subtotal",
+          "settings": {}
+        },
+        "buttons": {
+          "type": "buttons",
+          "settings": {}
+        },
+        "cart_notes": {
+          "type": "cart_notes",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "subtotal",
+        "buttons",
+        "cart_notes"
+      ],
+      "settings": {
+        "show_top_divider": false,
+        "divider_color_scheme": "",
+        "color_scheme": ""
+      }
+    }
+  },
+  "order": [
+    "main-cart"
+  ]
+}

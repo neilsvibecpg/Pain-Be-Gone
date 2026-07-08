@@ -1,0 +1,33 @@
+{% assign checklist_items = "Instant cooling-to-warming pain relief|Our Award-Winning 🏆 fast-acting, non-greasy formula|Helps reduce inflammation & soreness|Trusted by thousands|Backed By Our 100% Money Back Guarantee" | split: "|" %}
+
+<ul class="hero-checklist">
+  {% for item in checklist_items %}
+    <li class="hero-checklist__item">
+      <span class="hero-checklist__icon">✔</span>
+      <span class="hero-checklist__text">{{ item }}</span>
+    </li>
+  {% endfor %}
+</ul>
+
+<style>
+  .hero-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .hero-checklist__item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+    color: #1a3a6b;
+    font-size: 16px;
+  }
+
+  .hero-checklist__icon {
+    color: #1a3a6b;
+    font-weight: bold;
+    flex-shrink: 0;
+  }
+</style>

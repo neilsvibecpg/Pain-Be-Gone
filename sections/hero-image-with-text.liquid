@@ -1,0 +1,355 @@
+{% comment %} Hero Section {% endcomment %}
+
+{{ 'section-hero.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign bg_color = section.settings.background_color
+  assign text_color = section.settings.text_color
+  assign subheading = section.settings.subheading
+  assign heading = section.settings.heading
+  assign body_text = section.settings.body_text
+  assign button_label = section.settings.button_label
+  assign button_url = section.settings.button_url
+  assign button_bg = section.settings.button_background_color
+  assign button_text_color = section.settings.button_text_color
+  assign image = section.settings.image
+  assign image_position = section.settings.image_position
+  assign content_alignment = section.settings.content_alignment
+  assign section_height = section.settings.section_height
+  assign padding_top = section.settings.padding_top
+  assign padding_bottom = section.settings.padding_bottom
+-%}
+
+<section
+  class="hero-section hero-section--image-{{ image_position }}"
+  style="
+    --hero-bg: {{ bg_color }};
+    --hero-text: {{ text_color }};
+    --hero-btn-bg: {{ button_bg }};
+    --hero-btn-text: {{ button_text_color }};
+    --hero-padding-top: {{ padding_top }}px;
+    --hero-padding-bottom: {{ padding_bottom }}px;
+    --hero-min-height: {{ section_height }}px;
+  "
+>
+  <div class="hero-section__content hero-section__content--{{ content_alignment }}">
+    {%- if subheading != blank -%}
+      <p class="hero-section__subheading">{{ subheading }}</p>
+    {%- endif -%}
+
+    {%- if heading != blank -%}
+      <h1 class="hero-section__heading">{{ heading }}</h1>
+    {%- endif -%}
+
+    {%- if body_text != blank -%}
+      <p class="hero-section__body">{{ body_text }}</p>
+    {%- endif -%}
+
+    {%- if button_label != blank -%}
+      <a
+        href="{{ button_url | default: '#' }}"
+        class="hero-section__button"
+      >
+        {{ button_label }}
+      </a>
+    {%- endif -%}
+  </div>
+
+  {%- if image != blank -%}
+    <div class="hero-section__media">
+      {{
+        image
+        | image_url: width: 1200
+        | image_tag:
+          loading: 'eager',
+          fetchpriority: 'high',
+          class: 'hero-section__image',
+          sizes: '(min-width: 750px) 50vw, 100vw'
+      }}
+    </div>
+  {%- else -%}
+    <div class="hero-section__media hero-section__media--placeholder">
+      {{ 'lifestyle-1' | placeholder_svg_tag: 'hero-section__image hero-section__image--placeholder' }}
+    </div>
+  {%- endif -%}
+</section>
+
+<style>
+  .hero-section {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--hero-bg, #e7e7e7);
+    min-height: var(--hero-min-height, 0px);
+  }
+
+  /* Desktop: side-by-side */
+  @media screen and (min-width: 750px) {
+    .hero-section {
+      flex-direction: row;
+      align-items: stretch;
+    }
+
+    .hero-section--image-right {
+      flex-direction: row;
+    }
+
+    .hero-section--image-left {
+      flex-direction: row-reverse;
+    }
+
+    .hero-section__content {
+      flex: 1 1 50%;
+    }
+
+    .hero-section__media {
+      flex: 1 1 50%;
+    }
+  }
+
+  /* Content */
+  .hero-section__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+    color: var(--hero-text, #0f4c81);
+  }
+
+  .hero-section__content--left {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .hero-section__content--center {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-section__content--right {
+    align-items: flex-end;
+    text-align: right;
+  }
+
+  @media screen and (max-width: 749px) {
+    .hero-section__content {
+      padding: var(--hero-padding-top, 40px) 24px var(--hero-padding-bottom, 40px);
+    }
+    .hero-section__heading {
+        font-size: 34.5px !important;
+    }
+    .hero-section__button {
+        width: fit-content !important;
+        flex-basis: unset !important;
+        height: fit-content !important;
+        color: #fff !important;
+        font-weight: 400 !important;
+        font-size: 20px !important;
+        padding: 8px 30px !important;
+    }
+    .hero-section__subheading, .hero-section__body {
+        font-size: 14px !important;
+    }
+  }
+
+  /* Subheading */
+  .hero-section__subheading {
+    margin: 0 0 20px;
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--hero-text, #0f4c81);
+  }
+
+  /* Heading */
+  .hero-section__heading {
+    margin: 0 0 20px;
+    font-size: 66px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--hero-text, #0f4c81);
+  }
+
+  /* Body */
+  .hero-section__body {
+    margin: 0 0 32px;
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--hero-text, #0f4c81);
+  }
+
+  /* Button */
+  .hero-section__button {
+    display: inline-block;
+    padding: 10px 32px;
+    background-color: var(--hero-btn-bg, #1b3a6b);
+    color: var(--hero-btn-text, #ffffff);
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+    border: 2px solid var(--hero-btn-bg, #1b3a6b);
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+  }
+
+  .hero-section__button:hover {
+    opacity: 0.85;
+  }
+
+  /* Media */
+  .hero-section__media {
+    overflow: hidden;
+    min-height: 320px;
+  }
+
+  .hero-section__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .hero-section__media--placeholder svg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Hero Image with Text",
+  "tag": "section",
+  "class": "section-hero",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Join 10,000+ customers who've found relief with Pain Be Gone PRO+."
+    },
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Fast Acting Pain Relief. Anytime, anywhere."
+    },
+    {
+      "type": "text",
+      "id": "body_text",
+      "label": "Body text",
+      "default": "Feel better in minutes."
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Get Relief Now"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button link"
+    },
+    {
+      "type": "header",
+      "content": "Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Image position (desktop)",
+      "options": [
+        { "value": "right", "label": "Right" },
+        { "value": "left", "label": "Left" }
+      ],
+      "default": "right"
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "content_alignment",
+      "label": "Content alignment",
+      "options": [
+        { "value": "left", "label": "Left" },
+        { "value": "center", "label": "Center" },
+        { "value": "right", "label": "Right" }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "section_height",
+      "label": "Minimum section height (desktop)",
+      "min": 0,
+      "max": 900,
+      "step": 10,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#e7e7e7"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#0f4c81"
+    },
+    {
+      "type": "color",
+      "id": "button_background_color",
+      "label": "Button background color",
+      "default": "#0f4c81"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button text color",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero Image with Text"
+    }
+  ]
+}
+{% endschema %}

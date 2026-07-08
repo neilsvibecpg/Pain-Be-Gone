@@ -1,0 +1,2367 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin language editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
+{
+  "settings_schema": {
+    "groups": {
+      "banners": "Banner",
+      "blog": "Blog",
+      "content": "Inhalt",
+      "elements": "Elemente",
+      "product": "Produkt",
+      "specialized": "Spezialisiert"
+    },
+    "typography": {
+      "name": "Typography",
+      "settings": {
+        "header__header": {
+          "content": "Rubriken"
+        },
+        "header__body": {
+          "content": "Körper"
+        },
+        "header__buttons": {
+          "content": "Buttons"
+        },
+        "header_font": {
+          "label": "Schriftart",
+          "info": "Die Auswahl einer anderen Schriftart kann die Geschwindigkeit Ihres Shops beeinträchtigen. [Erfahren Sie mehr über Systemschriftarten](https:\/\/help.shopify.com\/en\/manual\/online-store\/os\/store-speed\/improving-speed#fonts)"
+        },
+        "body_font": {
+          "label": "Schriftart",
+          "info": "Die Auswahl einer anderen Schriftart kann die Geschwindigkeit Ihres Shops beeinträchtigen. [Erfahren Sie mehr über Systemschriftarten](https:\/\/help.shopify.com\/en\/manual\/online-store\/os\/store-speed\/improving-speed#fonts)"
+        },
+        "button_font": {
+          "label": "Schriftart",
+          "info": "Die Auswahl einer anderen Schriftart kann die Geschwindigkeit Ihres Shops beeinträchtigen. [Erfahren Sie mehr über Systemschriftarten](https:\/\/help.shopify.com\/en\/manual\/online-store\/os\/store-speed\/improving-speed#fonts)"
+        },
+        "scale": {
+          "label": "Skala der Schriftgröße"
+        },
+        "line_height": {
+          "label": "Skala der Zeilenhöhe"
+        },
+        "letter_spacing": {
+          "label": "Abstand zwischen den Buchstaben"
+        },
+        "capitalize": {
+          "label": "Großbuchstaben"
+        }
+      }
+    },
+    "colors": {
+      "name": "Farben",
+      "settings": {
+        "background": {
+          "label": "Hintergrund"
+        },
+        "text": {
+          "label": "Text"
+        },
+        "accent": {
+          "label": "Akzent"
+        },
+        "accent_text": {
+          "label": "Text mit Akzent"
+        },
+        "contrast": {
+          "label": "Kontrast"
+        },
+        "contrast_text": {
+          "label": "Text zum Kontrast",
+          "info": "Die Kontrastfarben werden für Elemente wie Trennwände und Hintergrundformen verwendet. Sie werden auch für Hover-Effekte verwendet, beispielsweise auf Schaltflächen. Wir empfehlen, eine hellere oder dunklere Version Ihrer Hintergrundfarbe zu erstellen."
+        },
+        "default_color_scheme": {
+          "label": "Standardfarbschema"
+        }
+      }
+    },
+    "design_features": {
+      "name": "Konstruktionsmerkmale",
+      "settings": {
+        "divider_style": {
+          "label": "Teiler-Stil"
+        },
+        "divider_style_waves": {
+          "label": "Wellen"
+        },
+        "divider_style_blocks": {
+          "label": "Blöcke"
+        },
+        "divider_style_spikes": {
+          "label": "Spikes"
+        },
+        "uniform_divider": {
+          "label": "Einheitlicher Trennwandstil"
+        },
+        "divider_height": {
+          "label": "Höhe der Trennwand"
+        },
+        "apply_divider_to_buttons": {
+          "label": "Trennlinienstil zu Schaltflächen hinzufügen",
+          "info": "Gilt nur für feste Tasten."
+        },
+        "field_style": {
+          "label": "Feldstil",
+          "info": "Wird für Formularfelder verwendet, z. B. Newsletter und Kontaktformular."
+        },
+        "icon_style": {
+          "label": "Symbolstil"
+        },
+        "corners": {
+          "content": "Ecken"
+        },
+        "button_corner_radius": {
+          "label": "Eckenradius der Schaltfläche"
+        },
+        "field_corner_radius": {
+          "label": "Feldeckenradius"
+        },
+        "image_corner_radius": {
+          "label": "Bildeckenradius"
+        },
+        "lines": {
+          "content": "Linien"
+        },
+        "divider_width": {
+          "label": "Teilerbreite"
+        },
+        "button_outline_width": {
+          "label": "Breite der Schaltflächenkontur"
+        },
+        "field_outline_width": {
+          "label": "Feldumrissbreite"
+        },
+        "background_shape_width": {
+          "label": "Breite der Hintergrundform"
+        },
+        "icon_width": {
+          "label": "Symbolbreite"
+        }
+      }
+    },
+    "social-media": {
+      "name": "Soziale Medien",
+      "settings": {
+        "social_media": {
+          "content": "Soziale Konten"
+        },
+        "social_x_link": {
+          "label": "X",
+          "info": "https:\/\/twitter.com\/shopify"
+        },
+        "social_facebook_link": {
+          "label": "Facebook",
+          "info": "https:\/\/facebook.com\/shopify"
+        },
+        "social_pinterest_link": {
+          "label": "Pinterest",
+          "info": "https:\/\/pinterest.com\/shopify"
+        },
+        "social_instagram_link": {
+          "label": "Instagram",
+          "info": "https:\/\/instagram.com\/shopify"
+        },
+        "social_tiktok_link": {
+          "label": "TikTok",
+          "info": "https:\/\/tiktok.com\/@shopify"
+        },
+        "social_linkedin_link": {
+          "label": "LinkedIn",
+          "info": "https:\/\/www.linedin.com\/company\/shopify"
+        },
+        "social_youtube_link": {
+          "label": "YouTube",
+          "info": "https:\/\/www.youtube.com\/shopify"
+        },
+        "share_icons": {
+          "content": "Freigabesymbole anzeigen"
+        },
+        "share_facebook": {
+          "label": "Facebook"
+        },
+        "share_x": {
+          "label": "X"
+        },
+        "share_pinterest": {
+          "label": "Pinterest"
+        },
+        "share_linkedin": {
+          "label": "Linkedin"
+        },
+        "share_image": {
+          "content": "Bild teilen",
+          "label": "Bild",
+          "info": "Wenn Sie einen Link in Beiträgen in sozialen Medien einfügen und die Seite kein Vorschaubild hat, wird dieses Bild als Vorschaubild angezeigt. [Mehr erfahren](https:\/\/help.shopify.com\/manual\/online-store\/images\/showing-social-media-thumbnail-images)"
+        }
+      }
+    },
+    "search_input": {
+      "name": "Suchverhalten",
+      "settings": {
+        "header": {
+          "content": "Produktvorschläge"
+        },
+        "predictive_search_enabled": {
+          "label": "Aktivieren Sie Produktvorschläge"
+        },
+        "predictive_search_show_vendor": {
+          "label": "Anbieter anzeigen",
+          "info": "Sichtbar, wenn Produktvorschläge aktiviert sind."
+        },
+        "predictive_search_show_price": {
+          "label": "Preis anzeigen",
+          "info": "Sichtbar, wenn Produktvorschläge aktiviert sind."
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favicon",
+      "settings": {
+        "favicon": {
+          "label": "Favicon-Bild",
+          "info": "Wird auf 32 x 32px verkleinert"
+        }
+      }
+    },
+    "layout": {
+      "name": "Layout",
+      "settings": {
+        "alignment": {
+          "label": "Textausrichtung",
+          "info": "Textausrichtung für Überschriften und Text."
+        },
+        "alignment_left": {
+          "label": "Links"
+        },
+        "alignment_center": {
+          "label": "Zentrum"
+        },
+        "alignment_right": {
+          "label": "Rechts"
+        },
+        "header__grid": {
+          "content": "Raster"
+        },
+        "paragraph__grid": {
+          "content": "Betrifft Bereiche mit einem mehrspaltigen Layout."
+        },
+        "columns_mobile": {
+          "label": "Anzahl der Spalten auf dem Handy",
+          "options__1": {
+            "label": "1 Spalte"
+          },
+          "options__2": {
+            "label": "2 Spalten"
+          }
+        }
+      }
+    },
+    "product-card": {
+      "name": "Produktkarte",
+      "settings": {
+        "image_ratio": {
+          "label": "Bildverhältnis",
+          "options__1": {
+            "label": "An das Bild anpassen"
+          },
+          "options__2": {
+            "label": "Porträt"
+          },
+          "options__3": {
+            "label": "Platz"
+          }
+        },
+        "show_bottom_divider": {
+          "label": "Untere Trennwand anzeigen"
+        },
+        "enable_quick_add_to_cart": {
+          "label": "Schnelles Hinzufügen zum Warenkorb aktivieren"
+        },
+        "quick_add_style": {
+          "label": "Schnellzufügungsstil",
+          "options__1": {
+            "label": "Symbol"
+          },
+          "options__2": {
+            "label": "Schaltfläche"
+          }
+        },
+        "show_secondary_image": {
+          "label": "Zweites Bild bei Hover anzeigen"
+        },
+        "show_vendor": {
+          "label": "Anbieter anzeigen"
+        },
+        "sale_badge_type": {
+          "label": "Verkaufsabzeichenanzeige",
+          "options__1": {
+            "label": "Statischer 'Sale' Text"
+          },
+          "options__2": {
+            "label": "Ersparter Betrag"
+          },
+          "options__3": {
+            "label": "Prozentuale Ersparnis"
+          }
+        },
+        "badge_color": {
+          "label": "Abzeichenfarbe"
+        }
+      }
+    },
+    "blog-card": {
+      "name": "Blog-Karte",
+      "settings": {
+        "show_author": {
+          "label": "Autor anzeigen"
+        },
+        "show_date": {
+          "label": "Datum anzeigen"
+        }
+      }
+    }
+  },
+  "sections": {
+    "all": {
+      "section_alignment": {
+        "label": "Abschnittsausrichtung"
+      },
+      "section_content": "Inhalt der Sektion",
+      "section_styling": "Gestaltung der Sektion",
+      "media_settings": "Medieneinstellungen",
+      "layout": {
+        "label": "Layout",
+        "grid": {
+          "label": "Raster"
+        },
+        "stacked": {
+          "label": "Gestapelt"
+        },
+        "slider": {
+          "label": "Schieberegler"
+        }
+      },
+      "color_scheme": {
+        "label": "Farbschema"
+      },
+      "colors": {
+        "color": {
+          "label": "Farbe"
+        },
+        "default": {
+          "label": "Standard"
+        },
+        "accent": {
+          "label": "Akzent"
+        },
+        "contrast": {
+          "label": "Kontrast"
+        }
+      },
+      "show_top_divider": {
+        "label": "Oberen Teiler anzeigen"
+      },
+      "top_divider_color_scheme": {
+        "label": "Farbschema der oberen Trennwand",
+        "info": "Um optimale Ergebnisse zu erzielen, wählen Sie das Farbschema des Abschnitts direkt oben aus."
+      },
+      "accent_image": {
+        "header": {
+          "content": "Akzent Bild"
+        },
+        "show_image": {
+          "label": "Bild anzeigen"
+        },
+        "horizontal_anchor": {
+          "label": "Horizontale Verankerung"
+        },
+        "vertical_anchor": {
+          "label": "Vertikale Verankerung",
+          "info": "Hinweis: Diese Einstellung wird nur wirksam, wenn der Wert größer ist als die unten angegebene Einstellung für die Akzentbildgröße."
+        },
+        "image_size": {
+          "label": "Bildgröße",
+          "info": "Sie wird überschrieben, wenn die Größe dazu führen würde, dass das Bild über den Rand des Abschnitts hinausragt."
+        },
+        "hide_on_mobile": {
+          "label": "Bild auf dem Handy ausblenden"
+        },
+        "show_in_front_of_image": {
+          "label": "Vor dem Akzentbild anzeigen"
+        },
+        "image_cover": {
+          "label": "Abschnitt mit Bild abdecken",
+          "info": "Dadurch werden die oben genannten Einstellungen überschrieben."
+        }
+      },
+      "buttons": {
+        "heading": "Schaltfläche",
+        "heading_multiple": "Schaltfläche(n)",
+        "button_one": "Schaltfläche #1",
+        "button_two": "Schaltfläche #2",
+        "style": {
+          "label": "Taste Stil"
+        },
+        "solid": {
+          "label": "Solide"
+        },
+        "outline": {
+          "label": "Gliederung"
+        },
+        "drawn": {
+          "label": "Gezeichnet"
+        },
+        "link": {
+          "label": "Link"
+        },
+        "button_text": {
+          "label": "Etikett der Schaltfläche"
+        },
+        "button_link": {
+          "label": "Schaltfläche Link"
+        }
+      },
+      "header": {
+        "label": "Überschrift",
+        "header_tag": {
+          "label": "Tag",
+          "h1": {
+            "label": "H1"
+          },
+          "h2": {
+            "label": "H2"
+          },
+          "h3": {
+            "label": "H3"
+          },
+          "h4": {
+            "label": "H4"
+          },
+          "h5": {
+            "label": "H5"
+          },
+          "h6": {
+            "label": "H6"
+          }
+        }
+      },
+      "default": {
+        "label": "Standard"
+      },
+      "text": {
+        "label": "Text"
+      },
+      "link": {
+        "label": "Link"
+      },
+      "link_optional": {
+        "label": "Link (optional)"
+      },
+      "image": {
+        "label": "Bild",
+        "info": ".png oder .svg empfohlen."
+      },
+      "video": {
+        "label": "Video"
+      },
+      "autoplay_video": {
+        "label": "Autoplay-Video",
+        "info": "Mit dieser Option werden die Videosteuerelemente ausgeblendet, Ihr Video wird stummgeschaltet und wiederholt abgespielt."
+      },
+      "columns_number": {
+        "label": "Anzahl der Spalten"
+      },
+      "columns_desktop": {
+        "label": "Anzahl der Spalten auf dem Desktop"
+      },
+      "contain_width": {
+        "label": "Breite einschließen"
+      },
+      "desktop": {
+        "label": "Desktop"
+      },
+      "mobile": {
+        "label": "Mobil"
+      },
+      "countdown": {
+        "name": "Countdown-Timer",
+        "end_date": {
+          "label": "Enddatum des Countdowns",
+          "info": "Geben Sie das Datum im Format MM\/TT\/JJJJ ein, z. B. 30.01.2026."
+        },
+        "end_time": {
+          "label": "Endzeit des Countdowns",
+          "info": "Geben Sie die Uhrzeit im Format HH:MM mit 24-Stunden-Zeit ein, z. B. 23:05."
+        },
+        "show_after": {
+          "label": "Ausblenden des Countdowns, wenn die Zeit erreicht ist"
+        },
+        "after_message": {
+          "label": "Nachricht, um den Countdown-Timer zu ersetzen durch",
+          "info": "Dies wird nur angezeigt, wenn das obige Kästchen markiert ist und das Datum und die Uhrzeit des Timers in der Vergangenheit liegen."
+        },
+        "overrides": {
+          "number_font_size": {
+            "label": "Zahlen-Schriftgröße"
+          },
+          "text_font_size": {
+            "label": "Text-Schriftgröße"
+          }
+        }
+      },
+      "collapsible_row": {
+        "name": "Zusammenklappbare Reihe",
+        "heading": {
+          "info": "Fügen Sie eine Überschrift ein, die den Inhalt erklärt.",
+          "label": "Überschrift"
+        },
+        "content": {
+          "label": "Inhalt der Zeile"
+        },
+        "page": {
+          "label": "Zeileninhalt der Seite"
+        },
+        "open_tab": {
+          "label": "Registerkarte öffnen"
+        },
+        "overrides": {
+          "row_header_font_size": {
+            "label": "Schriftgröße der Zeilenüberschrift"
+          },
+          "row_content_font_size": {
+            "label": "Schriftgröße des Inhalts"
+          }
+        }
+      },
+      "icon-with-text": {
+        "name": "Icon mit Text",
+        "icon": {
+          "label": "Icon",
+          "info": "75x75px .jpg oder .svg empfohlen."
+        }
+      },
+      "divider": {
+        "name": "Teiler",
+        "settings": {
+          "color": {
+            "label": "Farbe",
+            "default": {
+              "label": "Standard"
+            },
+            "accent": {
+              "label": "Akzent"
+            },
+            "contrast": {
+              "label": "Kontrast"
+            }
+          }
+        }
+      },
+      "custom_liquid": {
+        "name": "Benutzerdefinierte Flüssigkeit",
+        "custom_liquid": {
+          "label": "Benutzerdefinierte Flüssigkeit",
+          "info": "Fügen Sie App-Snippets oder anderen Liquid-Code hinzu, um erweiterte Anpassungen vorzunehmen."
+        }
+      },
+      "background_shape": {
+        "header": {
+          "content": "Hintergrundform",
+          "info": "Hintergrundformen werden in diesem Abschnitt nicht angezeigt, wenn Sie ein Layout mit voller Breite verwenden."
+        },
+        "full_width_layout": {
+          "label": "Layout mit voller Breite aktivieren",
+          "info": "Diese Einstellung ist nicht mit Hintergrundformen kompatibel."
+        },
+        "show_background_shape": {
+          "label": "Form zeigen"
+        },
+        "background_shape_color": {
+          "label": "Farbe",
+          "accent": {
+            "label": "Akzent"
+          },
+          "contrast": {
+            "label": "Kontrast"
+          }
+        },
+        "background_shape_style": {
+          "label": "Stil",
+          "solid": {
+            "label": "Solide"
+          },
+          "outline": {
+            "label": "Gliederung"
+          }
+        },
+        "background_shape_top": {
+          "label": "Oberste Position"
+        },
+        "background_shape_right": {
+          "label": "Rechte Position"
+        },
+        "background_shape_bottom": {
+          "label": "Untere Position"
+        },
+        "background_shape_left": {
+          "label": "Linke Position"
+        }
+      },
+      "image_ratio": {
+        "label": "Bildverhältnis",
+        "options": {
+          "adapt": {
+            "label": "An Bild anpassen"
+          },
+          "portrait": {
+            "label": "Porträt"
+          },
+          "landscape": {
+            "label": "Landschaft"
+          },
+          "square": {
+            "label": "Quadrat"
+          }
+        }
+      },
+      "image_width": {
+        "label": "Bildbreite"
+      },
+      "sticker": {
+        "name": "Sticker",
+        "settings": {
+          "size": {
+            "label": "Größe"
+          },
+          "animation_style": {
+            "label": "Animationsstil",
+            "options__1": {
+              "label": "Statisch"
+            },
+            "options__2": {
+              "label": "Bouncen"
+            },
+            "options__3": {
+              "label": "Im Uhrzeigersinn drehen"
+            },
+            "options__4": {
+              "label": "Gegenuhrzeigersinn drehen"
+            }
+          }
+        }
+      },
+      "animations": {
+        "animation_speed": {
+          "label": "Animationsgeschwindigkeit",
+          "options__1": {
+            "label": "Langsam"
+          },
+          "options__2": {
+            "label": "Mittel"
+          },
+          "options__3": {
+            "label": "Schnell"
+          }
+        }
+      },
+      "horizontally_scrolling_content": {
+        "scroll_direction": {
+          "label": "Scrollrichtung",
+          "options__1": {
+            "label": "Von links nach rechts"
+          },
+          "options__2": {
+            "label": "Von rechts nach links"
+          }
+        },
+        "scroll_speed": {
+          "label": "Scrollgeschwindigkeit",
+          "info": "Gilt nicht, wenn die Einstellung 'Scrollen beim Seiten-Scrollen' unten ausgewählt ist"
+        },
+        "animation_style": {
+          "label": "Animationsstil",
+          "options__1": {
+            "label": "Konstantes Scrollen"
+          },
+          "options__2": {
+            "label": "Konstantes Scrollen mit Pause beim Hover"
+          },
+          "options__3": {
+            "label": "Nur beim Seiten-Scroll scrollen"
+          }
+        },
+        "font_style": {
+          "label": "Schriftstil",
+          "options__1": {
+            "label": "Überschrift"
+          },
+          "options__2": {
+            "label": "Textkörper"
+          }
+        },
+        "font_size": {
+          "label": "Schriftgröße"
+        }
+      },
+      "wave": {
+        "header": "Welle",
+        "separator": {
+          "label": "Trenner",
+          "options__1": {
+            "label": "Keiner"
+          },
+          "options__2": {
+            "label": "|"
+          },
+          "options__3": {
+            "label": "-"
+          }
+        },
+        "custom_separator": {
+          "label": "Benutzerdefinierter Trenner",
+          "info": "Dies überschreibt die oben festgelegte Trenner-Einstellung. Weitere Informationen zur Quelle eines benutzerdefinierten Trenners finden Sie [hier](https://www.squiggleandcode.com/divide-theme-documentation/how-to-configure-a-custom-separator)."
+        },
+        "position": {
+          "label": "Wellenposition",
+          "options__1": {
+            "label": "Über dem Inhalt"
+          },
+          "options__2": {
+            "label": "Unter dem Inhalt"
+          }
+        },
+        "wave_text": {
+          "name": "Welle - Text"
+        }
+      },
+      "overrides": {
+        "header": "Erweiterte Gestaltung",
+        "override_default_styles": {
+          "label": "Standard-Stile überschreiben",
+          "info": "Für Größenüberschreibungen: 0 = Theme-Standard, positive Werte = vergrößern, negative = verkleinern."
+        },
+        "override_space_above": {
+          "label": "Abstand oben"
+        },
+        "override_space_below": {
+          "label": "Abstand unten"
+        },
+        "override_header_font_size": {
+          "label": "Überschrift Schriftgröße"
+        },
+        "override_text_font_size": {
+          "label": "Text-Schriftgröße"
+        },
+        "header_section": {
+          "label": "Abschnitt"
+        },
+        "header_intro": {
+          "label": "Einführung"
+        },
+        "header_content": {
+          "label": "Inhalt"
+        }
+      }
+    },
+    "apps": {
+      "name": "Apps",
+      "settings": {
+        "include_margins": {
+          "label": "Die Ränder der Abschnitte müssen mit dem Thema übereinstimmen."
+        }
+      },
+      "presets": {
+        "name": "Apps"
+      }
+    },
+    "collection-list": {
+      "name": "Liste der Sammlungen",
+      "settings": {
+        "title": {
+          "label": "Überschrift"
+        },
+        "all_collections": {
+          "label": "Alle Sammlungen anzeigen",
+          "info": "Wenn dieses Kästchen markiert ist, werden alle Sammlungen, die als Blöcke hinzugefügt wurden, überschrieben."
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Sammlung",
+          "settings": {
+            "collection": {
+              "label": "Sammlung"
+            },
+            "image": {
+              "label": "Bild",
+              "info": "Wenn kein Bild ausgewählt wird, wird das Bild der Sammlung verwendet. 700px breites .jpg empfohlen."
+            }
+          }
+        }
+      },
+      "overrides": {
+        "collection_font_size": {
+          "label": "Sammlungsschriftgröße"
+        }
+      },
+      "presets": {
+        "name": "Liste der Sammlungen"
+      }
+    },
+    "comparison-table": {
+      "name": "Vergleichstabelle",
+      "settings": {
+        "header": {
+          "content": "Tabelle"
+        },
+        "column_1_header": {
+          "label": "Spaltenüberschrift 1"
+        },
+        "column_1_image": {
+          "label": "Spaltenbild 1"
+        },
+        "column_2_header": {
+          "label": "Spaltenüberschrift 2"
+        },
+        "column_2_image": {
+          "label": "Spaltenbild 2"
+        },
+        "column_3_header": {
+          "label": "Spaltenüberschrift 3"
+        },
+        "column_3_image": {
+          "label": "Spaltenbild 3"
+        },
+        "highlight_column": {
+          "label": "Spalte hervorheben",
+          "options__1": {
+            "label": "1"
+          },
+          "options__2": {
+            "label": "2"
+          },
+          "options__3": {
+            "label": "3"
+          }
+        },
+        "highlight_column_color": {
+          "label": "Farbe der hervorgehobenen Spalte"
+        }
+      },
+      "blocks": {
+        "table-row": {
+          "name": "Tabellenzeile",
+          "settings": {
+            "hide_text_on_mobile": {
+              "label": "Text auf Mobilgeräten ausblenden"
+            },
+            "header": {
+              "content": "Spalten"
+            },
+            "column_1_state": {
+              "label": "Spalte 1"
+            },
+            "column_2_state": {
+              "label": "Spalte 2"
+            },
+            "column_3_state": {
+              "label": "Spalte 3"
+            },
+            "column_state_options": {
+              "options__1": {
+                "label": "Häkchen"
+              },
+              "options__2": {
+                "label": "Kreuz"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Vergleichstabelle"
+      }
+    },
+    "contact-form": {
+      "name": "Kontakt-Formular",
+      "blocks": {
+        "all": {
+          "settings": {
+            "half_width": "Halbe Breite",
+            "required": "Erforderlich"
+          }
+        },
+        "text": {
+          "name": "Kurzer Text",
+          "settings": {
+            "text": {
+              "label": "Text"
+            }
+          }
+        },
+        "email": {
+          "name": "E-Mail",
+          "settings": {
+            "paragraph": {
+              "content": "Beachten Sie, dass dies ein Pflichtfeld ist. Wenn Sie den Block entfernen, wird das E-Mail-Feld als letztes Feld in das Formular eingefügt."
+            }
+          }
+        },
+        "phone": {
+          "name": "Rufnummer"
+        },
+        "textarea": {
+          "name": "Langer Text",
+          "settings": {
+            "text": {
+              "label": "Text"
+            }
+          }
+        },
+        "checkbox": {
+          "name": "Kontrollkästchen",
+          "settings": {
+            "text": {
+              "label": "Text"
+            }
+          }
+        },
+        "radio": {
+          "name": "Optionsschaltflächen",
+          "settings": {
+            "text": {
+              "label": "Text"
+            },
+            "option_one": {
+              "label": "Option eins"
+            },
+            "option_two": {
+              "label": "Option zwei"
+            },
+            "option_three": {
+              "label": "Option drei"
+            }
+          }
+        },
+        "select": {
+          "name": "Dropdown-Feld",
+          "settings": {
+            "text": {
+              "label": "Text"
+            },
+            "option_one": {
+              "label": "Option eins"
+            },
+            "option_two": {
+              "label": "Option zwei"
+            },
+            "option_three": {
+              "label": "Option drei"
+            },
+            "option_four": {
+              "label": "Option vier"
+            },
+            "option_five": {
+              "label": "Option fünf"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Kontakt-Formular"
+      }
+    },
+    "custom-liquid": {
+      "name": "Benutzerdefinierte Flüssigkeit",
+      "settings": {
+        "custom_liquid": {
+          "label": "Benutzerdefinierte Flüssigkeit",
+          "info": "Fügen Sie App-Snippets oder anderen Liquid-Code hinzu, um erweiterte Anpassungen vorzunehmen."
+        }
+      },
+      "presets": {
+        "name": "Benutzerdefinierte Flüssigkeit"
+      }
+    },
+    "faq": {
+      "name": "FAQ",
+      "settings": {
+        "show_sidebar": {
+          "label": "Seitenleiste anzeigen",
+          "info": "Dies wird auf dem Desktop nur angezeigt, wenn Sie Gruppenüberschriftenblöcke verwenden."
+        }
+      },
+      "blocks": {
+        "group_heading": {
+          "name": "Gruppenüberschrift"
+        }
+      },
+      "overrides": {
+        "group_heading_font_size": {
+          "label": "Gruppen-Schriftgröße"
+        },
+        "question_font_size": {
+          "label": "Fragen-Schriftgröße"
+        },
+        "answer_font_size": {
+          "label": "Antwort-Schriftgröße"
+        }
+      },
+      "presets": {
+        "name": "FAQ"
+      }
+    },
+    "featured-blog": {
+      "name": "Ausgewählter Blog",
+      "settings": {
+        "blog": {
+          "label": "Blog"
+        },
+        "tags": {
+          "label": "Tag filtern",
+          "info": "Um die Beiträge nach einem bestimmten Tag zu filtern, geben Sie diesen oben ein. Achten Sie auf die richtige Schreibweise, z. B. Rezepte. Um alle Beiträge anzuzeigen, lassen Sie dieses Feld leer."
+        },
+        "post_limit": {
+          "label": "Anzahl der anzuzeigenden Blogeinträge"
+        },
+        "show_excerpt": {
+          "label": "Auszug aus dem Blogpost anzeigen"
+        },
+        "show_view_all": {
+          "label": "Aktivieren Sie die Schaltfläche \"Alle anzeigen\", wenn der Blog mehr Blogbeiträge enthält als angezeigt werden"
+        }
+      },
+      "overrides": {
+        "article_title_font_size": {
+          "label": "Titel-Schriftgröße"
+        },
+        "article_date_font_size": {
+          "label": "Datum-Schriftgröße"
+        },
+        "article_excerpt_font_size": {
+          "label": "Auszug-Schriftgröße"
+        }
+      },
+      "presets": {
+        "name": "Ausgewählter Blog"
+      }
+    },
+    "featured-article": {
+      "name": "Ausgewählter Blogbeitrag",
+      "settings": {
+        "article": {
+          "label": "Blog-Beitrag"
+        },
+        "latest_blog_post": {
+          "label": "Blog, um den neuesten Blogbeitrag von",
+          "info": "Damit werden alle Artikel überschrieben, die in der obigen Einstellung ausgewählt wurden. Der Abschnitt wird sich dynamisch ändern, wenn Sie neue Blogbeiträge hochladen."
+        },
+        "image": {
+          "info": "Wenn kein Bild ausgewählt wird, wird das Bild aus dem Blogbeitrag verwendet."
+        },
+        "image_position": {
+          "label": "Bildposition",
+          "left": {
+            "label": "Links"
+          },
+          "right": {
+            "label": "Rechts"
+          }
+        },
+        "image_width": {
+          "label": "Bildbreite",
+          "info": "Gilt nur für den Desktop",
+          "one_third": {
+            "label": "1\/3"
+          },
+          "one_half": {
+            "label": "1\/2"
+          },
+          "two_thirds": {
+            "label": "2\/3"
+          }
+        }
+      },
+      "blocks": {
+        "title": {
+          "name": "Titel"
+        },
+        "date": {
+          "name": "Date"
+        },
+        "author": {
+          "name": "Autor"
+        },
+        "read_more_button": {
+          "name": "Weitere Schaltfläche lesen"
+        },
+        "post_content": {
+          "name": "Postauszug",
+          "settings": {
+            "excerpt_length": {
+              "label": "Auszugslänge"
+            }
+          }
+        },
+        "comments": {
+          "name": "Anzahl der Kommentare"
+        },
+        "text": {
+          "name": "Text"
+        }
+      },
+      "presets": {
+        "name": "Ausgewählter Blogbeitrag"
+      }
+    },
+    "featured-collection": {
+      "name": "Ausgewählte Sammlung",
+      "settings": {
+        "collection": {
+          "label": "Sammlung"
+        },
+        "products_to_show": {
+          "label": "Maximal zu zeigende Produkte"
+        },
+        "show_view_all": {
+          "label": "Aktivieren Sie \"Alle anzeigen\", wenn die Sammlung mehr Produkte enthält als angezeigt werden"
+        }
+      },
+      "overrides": {
+        "product_title_font_size": {
+          "label": "Titel-Schriftgröße"
+        },
+        "product_price_font_size": {
+          "label": "Preis-Schriftgröße"
+        },
+        "product_vendor_font_size": {
+          "label": "Anbieter-Schriftgröße"
+        }
+      },
+      "presets": {
+        "name": "Ausgewählte Sammlung"
+      }
+    },
+    "product-features": {
+      "name": "Produktmerkmale",
+      "blocks": {
+        "product_feature": {
+          "name": "Produktmerkmal"
+        }
+      },
+      "overrides": {
+        "heading_font_size": {
+          "label": "Überschrift-Schriftgröße"
+        },
+        "feature_text_font_size": {
+          "label": "Text-Schriftgröße"
+        }
+      },
+      "presets": {
+        "name": "Produktmerkmale"
+      }
+    },
+    "grid-with-content": {
+      "name": "Raster mit Inhalt",
+      "blocks": {
+        "content": {
+          "name": "Inhalt"
+        },
+        "icon": {
+          "name": "Icon",
+          "settings": {
+            "icon": {
+              "label": "Icon",
+              "info": ".png oder .svg empfohlen"
+            }
+          }
+        },
+        "image": {
+          "name": "Bild",
+          "settings": {
+            "image": {
+              "label": "Bild",
+              "info": "Quadratisches .jpg empfohlen"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Raster mit Inhalt"
+      }
+    },
+    "featured-product": {
+      "name": "Ausgewähltes Produkt",
+      "settings": {
+        "product": {
+          "label": "Produkt"
+        }
+      },
+      "presets": {
+        "name": "Ausgewähltes Produkt"
+      }
+    },
+    "footer-icons": {
+      "name": "Fußzeilen-Symbole",
+      "settings": {
+        "image_size": {
+          "label": "Bildbreite"
+        }
+      },
+      "blocks": {
+        "icon": {
+          "settings": {
+            "name": "Icon",
+            "image": {
+              "label": "Icon",
+              "info": "100x100px .jpg oder .svg empfohlen"
+            },
+            "text": {
+              "label": "Text"
+            },
+            "link": {
+              "label": "Link (optional)"
+            }
+          }
+        }
+      }
+    },
+    "footer": {
+      "name": "Fußzeile",
+      "settings": {
+        "show_dividers": {
+          "label": "Trenner anzeigen"
+        },
+        "show_social": {
+          "label": "Symbole für soziale Medien anzeigen",
+          "info": "Um Ihre Konten in den sozialen Medien anzuzeigen, verknüpfen Sie sie in Ihren Themeneinstellungen."
+        },
+        "show_follow_on_shop": {
+          "label": "Button Follow on Shop anzeigen",
+          "info": "Damit Kunden deinem Shop in der Shop-App über deine Storefront folgen können, muss Shop Pay aktiviert sein. [Mehr erfahren](https:\/\/help.shopify.com\/en\/manual\/online-store\/themes\/customizing-themes\/add-shop-buttons)"
+        },
+        "enable_payment_icons": {
+          "label": "Zahlungssymbole anzeigen"
+        },
+        "bottom_bar_menu": {
+          "label": "Menü der unteren Leiste",
+          "info": "Zeigt nur Menüpunkte der obersten Ebene an."
+        },
+        "show_policy_links": {
+          "label": "Richtlinienlinks anzeigen"
+        }
+      },
+      "blocks": {
+        "link_list": {
+          "name": "Menü",
+          "settings": {
+            "header": {
+              "label": "Überschrift",
+              "info": "Leer lassen, um die Überschrift wegzulassen."
+            },
+            "menu": {
+              "label": "Menü",
+              "info": "Zeigt nur Menüpunkte der obersten Ebene an."
+            }
+          }
+        },
+        "text": {
+          "name": "Text",
+          "settings": {
+            "header": {
+              "label": "Überschrift"
+            },
+            "subtext": {
+              "label": "Haupttext"
+            }
+          }
+        },
+        "image": {
+          "name": "Bild",
+          "settings": {
+            "image": {
+              "label": "Bild",
+              "info": "300px breit .png empfohlen"
+            },
+            "size": {
+              "label": "Größe",
+              "options__small": "Klein",
+              "options__large": "Groß"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Newsletter",
+          "settings": {
+            "header": {
+              "label": "Überschrift"
+            },
+            "subtext": {
+              "label": "Haupttext"
+            },
+            "show_name_field": {
+              "label": "Namensfeld anzeigen"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "Kopfzeile",
+      "blocks": {
+        "announcement-bar": {
+          "name": "Ankündigungsleiste",
+          "settings": {
+            "background_color": {
+              "label": "Hintergrundfarbe"
+            },
+            "text_color": {
+              "label": "Textfarbe"
+            }
+          }
+        },
+        "top-bar": {
+          "name": "Obere Leiste",
+          "settings": {
+            "menu": {
+              "label": "Sekundäres Menü",
+              "info": "Zeigt nur Menüpunkte der obersten Ebene an."
+            },
+            "enable_country_selector": {
+              "label": "Länder-\/Regionenauswahl einschalten",
+              "info": "Um ein Land\/eine Region hinzuzufügen, gehen Sie zu Ihren [Zahlungseinstellungen](\/admin\/Einstellungen\/Zahlungen)"
+            },
+            "enable_language_selector": {
+              "label": "Sprachauswahl einschalten",
+              "info": "Um eine Sprache hinzuzufügen, gehen Sie zu Ihren [Spracheinstellungen](\/admin\/settings\/languages)"
+            }
+          }
+        },
+        "header": {
+          "name": "Kopfzeile",
+          "settings": {
+            "logo": {
+              "label": "Logo-Bild"
+            },
+            "menu": {
+              "label": "Menü",
+              "info": "Um Links der dritten Ebene als Mega-Menü anzuzeigen, fügen Sie den Mega-Menü-Block in den Kopfzeilenbereich ein. [Mehr erfahren](https:\/\/www.squiggleandcode.com\/divide-theme-documentation\/how-to-configure-a-mega-menu)"
+            },
+            "show_search": {
+              "label": "Suchsymbol anzeigen"
+            },
+            "enable_sticky_header": {
+              "label": "Sticky-Header einschalten"
+            },
+            "show_divider": {
+              "label": "Teiler anzeigen"
+            },
+            "cart_icon_style": {
+              "label": "Warenkorb-Symbol",
+              "options__1": {
+                "label": "Tasche"
+              },
+              "options__2": {
+                "label": "Warenkorb"
+              },
+              "options__3": {
+                "label": "Korb"
+              }
+            },
+            "logo_width": {
+              "unit": "px",
+              "label": "Breite des Logos"
+            },
+            "logo_position": {
+              "label": "Position des Desktop-Logos",
+              "options__1": {
+                "label": "Mitte links"
+              },
+              "options__3": {
+                "label": "Oben Mitte"
+              },
+              "info": "Die Position wird automatisch für Mobilgeräte optimiert."
+            }
+          }
+        },
+        "mega_menu": {
+          "name": "Mega-Menü",
+          "settings": {
+            "paragraph": {
+              "content": "Aufgrund des Dropdown-Effekts beim Hovern ist das Mega-Menü nur mit einer einzigen Reihe von Menüpunkten kompatibel. Wenn Sie mehr als diese haben, verwenden Sie bitte stattdessen das Standard-Dropdown."
+            },
+            "menu_item": {
+              "label": "Menüpunkte",
+              "info": "Der Name des obersten Menüelements, dem das Megamenü hinzugefügt wird."
+            },
+            "show_second_level_links": {
+              "label": "Links der zweiten Ebene anzeigen"
+            },
+            "header_one": "Punkt eins",
+            "image_one": {
+              "label": "Bild",
+              "info": "500px breit .jpg empfohlen"
+            },
+            "text_one": {
+              "label": "Text"
+            },
+            "link_one": {
+              "label": "Link"
+            },
+            "header_two": "Punkt zwei",
+            "image_two": {
+              "label": "Bild"
+            },
+            "text_two": {
+              "label": "Text"
+            },
+            "link_two": {
+              "label": "Link"
+            }
+          }
+        }
+      }
+    },
+    "horizontally_scrolling_content": {
+      "name": "Horizontal scrollende Inhalte",
+      "settings": {
+        "gap": {
+          "label": "Abstand zwischen den Blöcken"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Bild",
+          "settings": {
+            "image": {
+              "info": "100x100px .jpg, .png oder .svg empfohlen."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Horizontal scrollende Inhalte"
+      }
+    },
+    "cart_notification": {
+      "name": "Warenkorb-Benachrichtigung",
+      "settings": {
+        "show_preview": {
+          "label": "Vorschau zeigen",
+          "info": "Verwenden Sie dies, damit Sie die Warenkorbbenachrichtigung während der Konfiguration sehen können. Denken Sie daran, das Kontrollkästchen einmal zu deaktivieren, wenn Sie Ihre Änderungen veröffentlichen."
+        },
+        "cart_style": {
+          "label": "Warenkorb-Stil",
+          "info": "Die Blöcke in diesem Abschnitt sind nur mit dem erweiterten Warenkorb-Stil kompatibel.",
+          "options__1": {
+            "label": "Minimal"
+          },
+          "options__2": {
+            "label": "Erweitert"
+          }
+        },
+        "secondary_button": {
+          "label": "Sekundär-Taste",
+          "options__1": {
+            "label": "Weiter einkaufen"
+          },
+          "options__2": {
+            "label": "Warenkorb ansehen"
+          },
+          "options__3": {
+            "label": "Versteckt"
+          }
+        },
+        "primary_button": {
+          "label": "Primär-Taste",
+          "options__1": {
+            "label": "Zur Kasse"
+          },
+          "options__2": {
+            "label": "Warenkorb ansehen + Zur Kasse"
+          }
+        }
+      },
+      "blocks": {
+        "product_benefits": {
+          "name": "Produktvorteile",
+          "settings": {
+            "paragraph": {
+              "content": "Wir unterstützen dynamische Vorteile für einzelne Produkte über Metafelder. [Mehr erfahren](https://www.squiggleandcode.com/divide-theme-documentation/cart-notification-product-benefits)"
+            },
+            "benefit_1_text": {
+              "label": "Vorteil #1 Text"
+            },
+            "benefit_1_icon": {
+              "label": "Vorteil #1 Symbol"
+            },
+            "benefit_2_text": {
+              "label": "Vorteil #2 Text"
+            },
+            "benefit_2_icon": {
+              "label": "Vorteil #2 Symbol"
+            },
+            "benefit_3_text": {
+              "label": "Vorteil #3 Text"
+            },
+            "benefit_3_icon": {
+              "label": "Vorteil #3 Symbol"
+            }
+          }
+        },
+        "upsells": {
+          "name": "Upsells",
+          "settings": {
+            "paragraph": {
+              "content": "Wir unterstützen dynamische Produkt-Upsells für einzelne Produkte über Metafelder. [Mehr erfahren](https://www.squiggleandcode.com/divide-theme-documentation/cart-notification-upsells)"
+            },
+            "product_1": {
+              "label": "Produkt #1"
+            },
+            "product_2": {
+              "label": "Produkt #2"
+            }
+          }
+        },
+        "reviews": {
+          "name": "Bewertungen",
+          "settings": {
+            "paragraph": {
+              "content": "Wir unterstützen dynamische Bewertungen für einzelne Produkte über Metafelder. [Mehr erfahren](https://www.squiggleandcode.com/divide-theme-documentation/cart-notification-reviews)"
+            },
+            "star_color": {
+              "label": "Stern Farbe"
+            },
+            "stars": {
+              "label": "Anzahl der Sterne"
+            },
+            "quote": {
+              "label": "Quote"
+            },
+            "reviewer_name": {
+              "label": "Name"
+            }
+          }
+        },
+        "content": {
+          "name": "Inhalt",
+          "settings": {
+            "paragraph": {
+              "content": "Wir unterstützen dynamische Inhalte für einzelne Produkte über Metafelder. [Mehr erfahren](https://www.squiggleandcode.com/divide-theme-documentation/cart-notification-content)"
+            }
+          }
+        }
+      }
+    },
+    "banner": {
+      "name": "Banner mit Inhalt",
+      "settings": {
+        "horizontal_alignment": {
+          "label": "Horizontale Textausrichtung",
+          "left": {
+            "label": "Links"
+          },
+          "middle": {
+            "label": "Mitte"
+          },
+          "right": {
+            "label": "Rechts"
+          }
+        },
+        "vertical_alignment": {
+          "label": "Vertikale Textausrichtung",
+          "top": {
+            "label": "Top"
+          },
+          "middle": {
+            "label": "Mitte"
+          },
+          "bottom": {
+            "label": "Unten"
+          }
+        },
+        "image_dt": {
+          "label": "Desktop-Bild",
+          "info": "2000x1200px .jpg empfohlen"
+        },
+        "video_dt": {
+          "label": "Desktop-Video"
+        },
+        "overlay_dt": {
+          "label": "Desktop-Overlay",
+          "info": "Dies wird nur über Bildern angezeigt."
+        },
+        "height_dt": {
+          "label": "Höhe der Arbeitsfläche",
+          "info": "Wenn Ihr Inhalt länger als die angegebene Höhe ist, wird das Banner gedehnt, um dem gerecht zu werden."
+        },
+        "horizontal_alignment_dt": {
+          "label": "Horizontale Textausrichtung auf dem Desktop",
+          "left": {
+            "label": "Links"
+          },
+          "middle": {
+            "label": "Mitte"
+          },
+          "right": {
+            "label": "Rechts"
+          }
+        },
+        "vertical_alignment_dt": {
+          "label": "Vertikale Textausrichtung auf dem Desktop",
+          "top": {
+            "label": "Top"
+          },
+          "middle": {
+            "label": "Mitte"
+          },
+          "bottom": {
+            "label": "Unten"
+          }
+        },
+        "content_width_dt": {
+          "label": "Breite des Desktop-Inhalts",
+          "info": "Beachten Sie, dass dies nur auf dem Desktop gilt. Der Inhalt wird auf Mobilgeräten automatisch breiter."
+        },
+        "image_mob": {
+          "label": "Mobiles Bild",
+          "info": "Wenn leer, wird das Desktop-Bild auf dem Handy verwendet. 750x1200px .jpg empfohlen"
+        },
+        "video_mob": {
+          "label": "Mobilvideo"
+        },
+        "overlay_mob": {
+          "label": "Mobiles Overlay",
+          "info": "Dies wird nur über Bildern angezeigt."
+        },
+        "height_mob": {
+          "label": "Mobile Höhe",
+          "info": "Wenn Ihr Inhalt länger als die angegebene Höhe ist, wird das Banner gedehnt, um dem gerecht zu werden."
+        },
+        "horizontal_alignment_mob": {
+          "label": "Mobile horizontale Textausrichtung",
+          "left": {
+            "label": "Links"
+          },
+          "middle": {
+            "label": "Mitte"
+          },
+          "right": {
+            "label": "Rechts"
+          }
+        },
+        "vertical_alignment_mob": {
+          "label": "Mobile vertikale Textausrichtung",
+          "top": {
+            "label": "Top"
+          },
+          "middle": {
+            "label": "Mitte"
+          },
+          "bottom": {
+            "label": "Unten"
+          }
+        }
+      },
+      "blocks": {
+        "header": {
+          "name": "Überschrift",
+          "settings": {
+            "header": {
+              "label": "Überschrift"
+            }
+          }
+        },
+        "text": {
+          "name": "Text",
+          "settings": {
+            "text": {
+              "label": "Text"
+            }
+          }
+        },
+        "liquid": {
+          "name": "Benutzerdefinierte Flüssigkeit",
+          "settings": {
+            "label": "Flüssig"
+          }
+        },
+        "button": {
+          "settings": {
+            "link_image": {
+              "label": "Link zur gesamten Bannersektion hinzufügen"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Banner mit Inhalt"
+      }
+    },
+    "banner-and-wave": {
+      "name": "Banner mit Inhalt und Welle",
+      "presets": {
+        "name": "Banner mit Inhalt und Welle"
+      }
+    },
+    "media-with-content": {
+      "name": "Medien mit Inhalt",
+      "settings": {
+        "media_position": {
+          "label": "Medienposition",
+          "left": {
+            "label": "Links"
+          },
+          "right": {
+            "label": "Rechts"
+          }
+        },
+        "media_width": {
+          "label": "Medienbreite",
+          "info": "Gilt nur für den Desktop",
+          "one_third": {
+            "label": "1\/3"
+          },
+          "one_half": {
+            "label": "1\/2"
+          },
+          "two_thirds": {
+            "label": "2\/3"
+          }
+        }
+      },
+      "blocks": {
+        "button": {
+        }
+      },
+      "presets": {
+        "name": "Medien mit Inhalt"
+      }
+    },
+    "media-with-content-and-wave": {
+      "name": "Medien mit Inhalt und Welle",
+      "presets": {
+        "name": "Medien mit Inhalt und Welle"
+      }
+    },
+    "main-article": {
+      "name": "Blog-Beitrag",
+      "blocks": {
+        "banner": {
+          "name": "Banner",
+          "settings": {
+            "height": {
+              "label": "Höhe"
+            },
+            "color_scheme": {
+              "info": "Wird verwendet, wenn dem Blogeintrag kein Featured Image zugewiesen ist."
+            },
+            "overlay": {
+              "label": "Bild-Overlay"
+            },
+            "show_title": {
+              "label": "Titel als Teil des Inhalts anzeigen"
+            },
+            "show_author": {
+              "label": "Autor anzeigen"
+            },
+            "show_date": {
+              "label": "Datum anzeigen"
+            },
+            "hide_image": {
+              "label": "Bild ausblenden",
+              "info": "Gilt nur, wenn der Blogbeitrag ein hervorgehobenes Bild enthält."
+            }
+          }
+        },
+        "content": {
+          "name": "Inhalt"
+        },
+        "author_bio": {
+          "name": "Biografie des Autors",
+          "info": "Diese Informationen stammen aus Ihren [Shopify-Admineinstellungen] (https:\/\/shopify.com\/admin\/settings\/account)."
+        },
+        "share_icons": {
+          "name": "Symbole teilen",
+          "info": "Diese Symbole werden von Ihren Themeneinstellungen übernommen."
+        },
+        "return_button": {
+          "name": "Schaltfläche \"Zurück zum Blog"
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Blog-Beiträge",
+      "settings": {
+        "post_limit": {
+          "label": "Anzahl der Blogeinträge, die auf jeder Seite angezeigt werden sollen."
+        }
+      }
+    },
+    "main-cart": {
+      "name": "Wagen",
+      "blocks": {
+        "subtotal": {
+          "name": "Zwischensumme Preis"
+        },
+        "buttons": {
+          "name": "Schaltfläche \"Zur Kasse gehen"
+        },
+        "cart_notes": {
+          "name": "Anmerkungen zum Warenkorb"
+        },
+        "free_shipping_bar": {
+          "name": "Kostenloser Versand bar",
+          "free_shipping_threshold": {
+            "label": "Schwelle für kostenlosen Versand",
+            "info": "Beachten Sie, dass dieser Wert nicht dynamisch aktualisiert wird. Wenn Sie also Ihre Versandeinstellungen in der Shopify-Verwaltung aktualisieren, müssen Sie den Wert auch hier aktualisieren. Geben Sie diesen Wert in der Währung Ihres Shops ein."
+          }
+        }
+      }
+    },
+    "main-collection-product-grid": {
+      "name": "Produktgitter",
+      "settings": {
+        "products_per_page": {
+          "label": "Produkte pro Seite"
+        },
+        "enable_filtering": {
+          "label": "Filterung einschalten",
+          "info": "Anpassen von [Filtern](\/admin\/menus)"
+        },
+        "enable_sorting": {
+          "label": "Sorting aktivieren"
+        },
+        "custom_badges": {
+          "content": "Individuelle Abzeichen",
+          "info": "Wir unterstützen die Verwendung eines Metafeldes zur Anzeige von benutzerdefinierten Abzeichen. Namespace: squiggle_and_code. Schlüssel: badges. Typ: einzeiliger Text (Liste). [Mehr erfahren](https:\/\/www.squiggleandcode.com\/divide-theme-documentation\/how-to-configure-custom-badges)"
+        }
+      }
+    },
+    "main-collection-header": {
+      "name": "Kopfzeile der Sammlung",
+      "blocks": {
+        "description": {
+          "label": "Sammlung Beschreibung"
+        }
+      }
+    },
+    "main-password-footer": {
+      "name": "Passwort-Fußzeile"
+    },
+    "main-password-header": {
+      "name": "Passwort-Kopfzeile",
+      "settings": {
+        "logo": {
+          "label": "Logo-Bild"
+        },
+        "logo_max_width": {
+          "label": "Benutzerdefinierte Logobreite",
+          "unit": "px"
+        }
+      }
+    },
+    "main-product": {
+      "name": "Informationen zum Produkt",
+      "blocks": {
+        "text": {
+          "settings": {
+            "show_as_badge": {
+              "label": "Als Badge anzeigen"
+            }
+          }
+        },
+        "title": {
+          "name": "Titel"
+        },
+        "price": {
+          "name": "Preis"
+        },
+        "variant_picker": {
+          "name": "Varianten-Picker",
+          "settings": {
+            "picker_type": {
+              "label": "Typ",
+              "options__1": {
+                "label": "Auswahlliste"
+              },
+              "options__2": {
+                "label": "Buttons"
+              }
+            }
+          },
+          "header": {
+            "content": "Farbmuster",
+            "info": "Wir unterstützen Farb- und Bildmuster für Varianten. Sie müssen Metafelder für Ihre Musterdaten einrichten. [Mehr erfahren](https://www.squiggleandcode.com/divide-theme-documentation/variant-swatches)"
+          }
+        },
+        "buy_buttons": {
+          "name": "Tasten kaufen",
+          "settings": {
+            "show_quantity_selector": {
+              "label": "Mengenselektor anzeigen"
+            },
+            "show_dynamic_checkout": {
+              "label": "Dynamische Checkout-Schaltflächen anzeigen",
+              "info": "Wenn Sie die in Ihrem Shop verfügbaren Zahlungsmethoden verwenden, sehen die Kunden ihre bevorzugte Option, wie PayPal oder Apple Pay. [Mehr erfahren](https:\/\/help.shopify.com\/manual\/using-themes\/change-the-layout\/dynamic-checkout)"
+            }
+          }
+        },
+        "pickup_availability": {
+          "name": "Verfügbarkeit der Abholung"
+        },
+        "description": {
+          "name": "Beschreibung"
+        },
+        "share": {
+          "name": "Symbole teilen",
+          "content": "Symbole teilen",
+          "info": "Vergewissern Sie sich, dass Sie in den Themeneinstellungen einige Symbole zur Anzeige ausgewählt haben."
+        },
+        "rating": {
+          "name": "Produktbewertung",
+          "settings": {
+            "paragraph": {
+              "content": "Um eine Bewertung anzuzeigen, fügen Sie eine Produktbewertungs-App hinzu. [Mehr erfahren](https:\/\/help.shopify.com\/manual\/online-store\/themes\/os20\/themes-by-shopify\/dawn\/page-types#product-rating-block)"
+            }
+          }
+        },
+        "complementary_products": {
+          "name": "Ergänzende Produkte",
+          "settings": {
+            "paragraph": {
+              "label": "Um ergänzende Produkte auszuwählen, fügen Sie die App Search & Discovery hinzu. [Mehr erfahren](https:\/\/help.shopify.com\/manual\/online-store\/search-and-discovery\/product-recommendations)"
+            },
+            "products_to_show": {
+              "label": "Maximal zu zeigende Produkte"
+            },
+            "products_per_page": {
+              "label": "Anzahl der Produkte pro Seite"
+            }
+          }
+        },
+        "low_stock": {
+          "name": "Niedriger Bestand",
+          "settings": {
+            "threshold": {
+              "label": "Schwellenwert",
+              "info": "Beachten Sie, dass dieser Block nur angezeigt wird, wenn das Kästchen \"Menge verfolgen\" im Produkteditor aktiviert ist."
+            }
+          }
+        },
+        "payment_icons": {
+          "name": "Zahlungssymbole"
+        },
+        "linked_products": {
+          "name": "Verknüpfte Produkte",
+          "settings": {
+            "content": "Verwenden Sie diesen Abschnitt, um ähnliche Produkte wie Varianten anzuzeigen. [Mehr erfahren](https:\/\/www.squiggleandcode.com\/divide-theme-documentation\/how-to-set-up-linked-product-swatches)",
+            "delimiter": {
+              "label": "Begrenzungszeichen",
+              "info": "Dies sollte die Markierung sein, die Sie verwenden, um den Farbnamen vom Produkttitel zu trennen."
+            },
+            "option_name": {
+              "label": "Name der Option"
+            },
+            "hide_for_sold_out_products": {
+              "label": "Ausblenden des Musters, wenn ein Produkt nicht verfügbar ist"
+            },
+            "allow_oos_link": {
+              "label": "Erlauben Sie dem Benutzer, auf nicht vorrätige Farbmuster zu klicken",
+              "info": "Beachten Sie, dass diese Einstellung nur gilt, wenn Sie nicht verfügbare Produktfelder ausblenden (die Einstellung oben)"
+            },
+            "swatch_style": {
+              "label": "Swatch-Stil",
+              "info": "Für andere Optionen als den Textlink stellen Sie bitte sicher, dass Sie das Farbmuster erstellt haben. Hinweis: Wenn Sie kein Bild für ein Farbfeld haben, wird es wieder zu einem Farbfeld.",
+              "options": {
+                "text_link": {
+                  "label": "Link zum Text"
+                },
+                "color_swatch": {
+                  "label": "Farbmuster"
+                },
+                "image_swatch": {
+                  "label": "Bild-Muster"
+                }
+              }
+            }
+          }
+        },
+        "personalization_text": {
+          "name": "Personalisierung - Text",
+          "settings": {
+            "option_name": {
+              "label": "Optionsname"
+            },
+            "required_field": {
+              "label": "Pflichtfeld"
+            },
+            "long_text": {
+              "label": "Als mehrzeiliges Textfeld anzeigen"
+            },
+            "max_characters": {
+              "label": "Maximale Anzahl von Zeichen",
+              "info": "Legen Sie den Wert Null fest, um eine unbegrenzte Anzahl von Zeichen zuzulassen."
+            }
+          }
+        },
+        "personalization_options": {
+          "name": "Personalisierung - Optionen",
+          "settings": {
+            "option_name": {
+              "label": "Optionsname"
+            },
+            "required_field": {
+              "label": "Pflichtfeld",
+              "info": "Beim Multiselect-Typ wird dies nur erzwungen, wenn Sie maximal eine Option haben."
+            },
+            "option_type": {
+              "label": "Typ",
+              "options": {
+                "buttons": {
+                  "label": "Radio Knöpfe"
+                },
+                "dropdown": {
+                  "label": "Runterfallen"
+                },
+                "multiselect": {
+                  "label": "Mehrfachauswahl"
+                }
+              }
+            },
+            "options": {
+              "label": "Optionen",
+              "info": "Mit einem Komma trennen. Z.B. Option 1, Option 2, Option3"
+            }
+          }
+        }
+      },
+      "settings": {
+        "header": {
+          "content": "Medien",
+          "info": "Erfahren Sie mehr über [Medientypen] (https:\/\/help.shopify.com\/manual\/products\/product-media)"
+        },
+        "media_size": {
+          "label": "Größe der Desktop-Medien",
+          "info": "Die Medien werden automatisch für Mobilgeräte optimiert.",
+          "options__1": {
+            "label": "Klein"
+          },
+          "options__2": {
+            "label": "Mittel"
+          },
+          "options__3": {
+            "label": "Groß"
+          }
+        },
+        "desktop_media_layout": {
+          "label": "Desktop-Medienlayout"
+        },
+        "mobile_show_arrows": {
+          "label": "Pfeile auf Mobilgeräten anzeigen"
+        },
+        "mobile_pagination": {
+          "label": "Mobile Seitennummerierung",
+          "dots": {
+            "label": "Punkte"
+          },
+          "thumbnails": {
+            "label": "Miniaturansichten"
+          }
+        },
+        "show_badges": {
+          "label": "Abzeichen über dem Bild anzeigen",
+          "info": "Wir unterstützen die Verwendung eines Metafeldes zur Anzeige von benutzerdefinierten Abzeichen. Namespace: squiggle_and_code. Schlüssel: badges. Typ: einzeiliger Text (Liste). [Mehr erfahren](https:\/\/www.squiggleandcode.com\/divide-theme-documentation\/how-to-configure-custom-badges)"
+        }
+      }
+    },
+    "main-search": {
+      "name": "Suchergebnisse",
+      "settings": {
+        "products_per_page": {
+          "label": "Produkte pro Seite"
+        },
+        "grid": {
+          "content": "Raster"
+        }
+      }
+    },
+    "columns": {
+      "name": "Rubriken",
+      "blocks": {
+        "item": {
+          "name": "Säule",
+          "settings": {
+            "image": {
+              "info": "Leer lassen, um das Bild auszublenden."
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Rubriken"
+      }
+    },
+    "reviews": {
+      "name": "Testimonials",
+      "settings": {
+        "star_color": {
+          "label": "Stern Farbe"
+        }
+      },
+      "overrides": {
+        "quote_font_size": {
+          "label": "Schriftgröße Zitat"
+        },
+        "name_font_size": {
+          "label": "Schriftgröße Name"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Zeugnis",
+          "stars": {
+            "label": "Anzahl der Sterne"
+          },
+          "quote": {
+            "label": "Quote"
+          },
+          "reviewer_name": {
+            "label": "Name"
+          }
+        }
+      },
+      "presets": {
+        "name": "Testimonials"
+      }
+    },
+    "newsletter": {
+      "name": "Anmeldung zum Newsletter",
+      "settings": {
+        "paragraph": {
+          "content": "Jedes E-Mail-Abonnement erstellt ein Kundenkonto. [Mehr erfahren](https:\/\/help.shopify.com\/en\/manual\/customers)"
+        },
+        "show_name_field": {
+          "label": "Namensfeld anzeigen"
+        }
+      },
+      "presets": {
+        "name": "Anmeldung zum Newsletter"
+      }
+    },
+    "page": {
+      "name": "Seite",
+      "settings": {
+        "page": {
+          "label": "Seite"
+        },
+        "show_page_title": {
+          "label": "Seitentitel anzeigen"
+        }
+      },
+      "presets": {
+        "name": "Seite"
+      }
+    },
+    "product-recommendations": {
+      "name": "Empfehlungen zum Produkt",
+      "settings": {
+        "heading": {
+          "label": "Überschrift"
+        },
+        "products_to_show": {
+          "label": "Maximal zu zeigende Produkte"
+        },
+        "paragraph__1": {
+          "content": "Dynamische Empfehlungen nutzen Bestell- und Produktinformationen, um sich im Laufe der Zeit zu verändern und zu verbessern. [Erfahren Sie mehr](https:\/\/help.shopify.com\/en\/themes\/development\/recommended-products)"
+        },
+        "header__2": {
+          "content": "Produktkarte"
+        },
+        "image_ratio": {
+          "label": "Bildverhältnis",
+          "options__1": {
+            "label": "An das Bild anpassen"
+          },
+          "options__2": {
+            "label": "Porträt"
+          },
+          "options__3": {
+            "label": "Platz"
+          }
+        },
+        "show_secondary_image": {
+          "label": "Zweites Bild bei Hover anzeigen"
+        },
+        "show_vendor": {
+          "label": "Anbieter anzeigen"
+        },
+        "header_mobile": {
+          "content": "Mobile Layout"
+        },
+        "columns_mobile": {
+          "label": "Anzahl der Spalten auf dem Handy",
+          "options__1": {
+            "label": "1 Spalte"
+          },
+          "options__2": {
+            "label": "2 Spalten"
+          }
+        }
+      }
+    },
+    "content": {
+      "name": "Inhalt",
+      "presets": {
+        "name": "Inhalt"
+      }
+    },
+    "video": {
+      "name": "Video",
+      "settings": {
+        "cover_image": {
+          "label": "Titelbild",
+          "info": "1400x900px .jpg empfohlen"
+        },
+        "video_url": {
+          "label": "URL",
+          "placeholder": "Verwenden Sie eine YouTube- oder Vimeo-URL",
+          "info": "Das Video wird auf der Seite abgespielt."
+        },
+        "description": {
+          "label": "Video-Alt-Text",
+          "info": "Beschreiben Sie das Video, um es für Kunden, die Bildschirmlesegeräte verwenden, zugänglich zu machen."
+        }
+      },
+      "presets": {
+        "name": "Video"
+      }
+    },
+    "collapsible_content": {
+      "name": "Ausklappbarer Inhalt",
+      "settings": {
+        "open_first_collapsible_row": {
+          "label": "Erste ausklappbare Zeile öffnen"
+        }
+      },
+      "presets": {
+        "name": "Ausklappbarer Inhalt"
+      }
+    },
+    "collage-banner": {
+      "name": "Collage-Banner",
+      "settings": {
+        "height_dt": {
+          "label": "Tischhöhe",
+          "info": "Beachten Sie: Wenn Ihr Inhalt länger als die angegebene Höhe ist, wird das Banner entsprechend gedehnt."
+        },
+        "horizontal_alignment_dt": {
+          "label": "Horizontale Textausrichtung auf dem Desktop",
+          "options": {
+            "left": "Links",
+            "middle": "Mitte",
+            "right": "Rechts"
+          }
+        },
+        "vertical_alignment_dt": {
+          "label": "Vertikale Textausrichtung auf dem Desktop",
+          "options": {
+            "top": "Spitze",
+            "middle": "Mitte",
+            "bottom": "Unten"
+          }
+        },
+        "content_width_dt": {
+          "label": "Breite des Desktop-Inhalts",
+          "info": "Beachten Sie, dass dies nur auf dem Desktop gilt. "
+        },
+        "height_mob": {
+          "label": "Mobile Höhe",
+          "info": "Beachten Sie: Wenn Ihr Inhalt länger als die angegebene Höhe ist, wird das Banner entsprechend gedehnt."
+        },
+        "horizontal_alignment_mob": {
+          "label": "Mobile horizontale Textausrichtung",
+          "options": {
+            "left": "Links",
+            "middle": "Mitte",
+            "right": "Rechts"
+          }
+        },
+        "vertical_alignment_mob": {
+          "label": "Mobile vertikale Textausrichtung",
+          "options": {
+            "top": "Spitze",
+            "middle": "Mitte",
+            "bottom": "Unten"
+          }
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Bild",
+          "settings": {
+            "image_ratio": {
+              "label": "Bildverhältnis",
+              "options": {
+                "adapt": {
+                  "label": "An Bild anpassen"
+                },
+                "portrait": {
+                  "label": "Porträt"
+                },
+                "landscape": {
+                  "label": "Landschaft"
+                },
+                "square": {
+                  "label": "Quadrat"
+                }
+              }
+            },
+            "image_size_dt": {
+              "label": "Desktopbildgröße",
+              "info": "Stellen Sie die Größe auf „0“ ein, um die natürliche Bildgröße zu verwenden."
+            },
+            "horizontal_alignment_dt": {
+              "label": "Horizontale Ausrichtung des Desktops"
+            },
+            "vertical_alignment_dt": {
+              "label": "Vertikale Ausrichtung des Desktops"
+            },
+            "image_size_mob": {
+              "label": "Mobile Bildgröße",
+              "info": "Stellen Sie die Größe auf „0“ ein, um die natürliche Bildgröße zu verwenden."
+            },
+            "horizontal_alignment_mob": {
+              "label": "Mobile horizontale Ausrichtung"
+            },
+            "vertical_alignment_mob": {
+              "label": "Mobile vertikale Ausrichtung"
+            },
+            "hide_on_mobile": {
+              "label": "Auf dem Handy ausblenden"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Collage-Banner"
+      }
+    },
+    "template-gift-card": {
+      "name": "Geschenkkartenbild",
+      "settings": {
+        "image": {
+          "label": "Benutzerdefiniertes Bild (optional)",
+          "info": "600 Pixel breites .jpg empfohlen."
+        }
+      }
+    }
+  }
+}

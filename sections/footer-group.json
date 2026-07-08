@@ -1,0 +1,112 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer Group",
+  "sections": {
+    "footer-icons": {
+      "type": "footer-icons",
+      "blocks": {
+        "4a50cc04-de1b-4b0d-8051-22d0927b0290": {
+          "type": "icon",
+          "settings": {
+            "text": "90 Day Money Back Guarantee",
+            "link": ""
+          }
+        },
+        "9e5984e3-7e32-4718-853b-595f113126b2": {
+          "type": "icon",
+          "settings": {
+            "text": "Immediate Relief",
+            "link": ""
+          }
+        },
+        "77988f10-88b1-42e8-8752-ab9ca7df03da": {
+          "type": "icon",
+          "settings": {
+            "text": "Trusted By Thousands",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "4a50cc04-de1b-4b0d-8051-22d0927b0290",
+        "9e5984e3-7e32-4718-853b-595f113126b2",
+        "77988f10-88b1-42e8-8752-ab9ca7df03da"
+      ],
+      "settings": {
+        "image_size": 50,
+        "color_scheme": "scheme-3"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "e1c7d806-9ef5-44cf-b9ec-caa39d42b518": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design.png",
+            "size": "large"
+          }
+        },
+        "09510bdc-afcf-448d-a24b-2d7c9ec60372": {
+          "type": "link_list",
+          "settings": {
+            "header": "Customer Service",
+            "menu": "footer"
+          }
+        },
+        "57c43578-6521-4b43-a4b9-e07fd48a5d55": {
+          "type": "text",
+          "settings": {
+            "header": "Instant Pain Relief. Or Your Money Back.",
+            "subtext": "<p>Instant cooling-to-warming relief that actually works.</p>"
+          }
+        },
+        "f40a072b-3d3e-4dba-8152-ab3293c93b62": {
+          "type": "newsletter",
+          "disabled": true,
+          "settings": {
+            "header": "Join our newsletter",
+            "subtext": "<p>and enjoy 10% off your first purchase!</p>",
+            "show_name_field": false
+          }
+        }
+      },
+      "block_order": [
+        "e1c7d806-9ef5-44cf-b9ec-caa39d42b518",
+        "09510bdc-afcf-448d-a24b-2d7c9ec60372",
+        "57c43578-6521-4b43-a4b9-e07fd48a5d55",
+        "f40a072b-3d3e-4dba-8152-ab3293c93b62"
+      ],
+      "settings": {
+        "bottom_bar_menu": "footer",
+        "show_policy_links": false,
+        "show_dividers": true,
+        "enable_payment_icons": true,
+        "show_social": true,
+        "show_follow_on_shop": true,
+        "show_top_divider": false,
+        "divider_color_scheme": "scheme-5",
+        "color_scheme": "scheme-6",
+        "show_accent_image": false,
+        "accent_horizontal_anchor": 0,
+        "accent_vertical_anchor": 0,
+        "accent_size": 30,
+        "hide_accent_on_mobile": true,
+        "accent_cover": false
+      }
+    }
+  },
+  "order": [
+    "footer-icons",
+    "footer"
+  ]
+}

@@ -1,0 +1,311 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "pagefly_section_cqdLGP": {
+      "type": "pagefly-section",
+      "name": "PageFly Section",
+      "settings": {
+        "section_id": "pf-b052973a"
+      }
+    },
+    "section_content_APn9qH": {
+      "type": "section-content",
+      "blocks": {
+        "heading_aQ8Ymj": {
+          "type": "heading",
+          "settings": {
+            "heading": "Deep, natural relief for muscles, joints, and everyday discomfort. Apply once. Feel the difference.",
+            "header_tag": "h3",
+            "contain_width": true,
+            "show_in_front_of_accent_image": true,
+            "override_default_styles": false,
+            "override_font_size": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_aQ8Ymj"
+      ],
+      "name": "t:sections.content.presets.name",
+      "settings": {
+        "show_top_divider": false,
+        "divider_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "show_accent_image": false,
+        "accent_vertical_anchor": 0,
+        "accent_horizontal_anchor": 0,
+        "accent_size": 30,
+        "hide_accent_on_mobile": true,
+        "accent_cover": false
+      }
+    },
+    "section_product_features_bxiKd9": {
+      "type": "section-product-features",
+      "blocks": {
+        "product_feature_cLtAFa": {
+          "type": "product_feature",
+          "settings": {
+            "header": "Instant Comfort",
+            "text": "<p>Feel tension fade seconds after one application.</p>",
+            "show_in_front_of_accent_image": true
+          }
+        },
+        "product_feature_mQbiAk": {
+          "type": "product_feature",
+          "settings": {
+            "header": "Works Deep",
+            "text": "<p>Targets inflammation where it starts.</p>",
+            "show_in_front_of_accent_image": true
+          }
+        },
+        "product_feature_jUbHNz": {
+          "type": "product_feature",
+          "settings": {
+            "header": "Powered by Plants",
+            "text": "<p>Natural ingrediets that actually deliver results.</p>",
+            "show_in_front_of_accent_image": true
+          }
+        },
+        "product_feature_Ei86Ld": {
+          "type": "product_feature",
+          "settings": {
+            "header": "Great For On The Go",
+            "text": "<p>Great for workouts, long days, and chronic flare-ups.</p>",
+            "show_in_front_of_accent_image": true
+          }
+        }
+      },
+      "block_order": [
+        "product_feature_cLtAFa",
+        "product_feature_mQbiAk",
+        "product_feature_jUbHNz",
+        "product_feature_Ei86Ld"
+      ],
+      "name": "t:sections.product-features.presets.name",
+      "settings": {
+        "heading": "Built for Real Pain. Made for Real Life.",
+        "header_tag": "h2",
+        "text": "",
+        "image": "shopify://shop_images/PBG_150Ml_Canada_Front_1.jpg",
+        "show_background_shape": false,
+        "background_shape_color": "contrast",
+        "background_shape_style": "outline",
+        "background_shape_top": 30,
+        "background_shape_right": 50,
+        "background_shape_bottom": 60,
+        "background_shape_left": 60,
+        "show_top_divider": false,
+        "divider_color_scheme": "",
+        "color_scheme": "",
+        "show_accent_image": false,
+        "accent_horizontal_anchor": 0,
+        "accent_vertical_anchor": 0,
+        "accent_size": 30,
+        "hide_accent_on_mobile": true,
+        "accent_cover": false,
+        "override_default_styles": false,
+        "override_space_above": 0,
+        "override_space_below": 0,
+        "override_header_font_size": 0,
+        "override_text_font_size": 0,
+        "override_heading_font_size": 0,
+        "override_feature_text_font_size": 0
+      }
+    },
+    "section_horizontally_scrolling_content_Up4cdG": {
+      "type": "section-horizontally-scrolling-content",
+      "blocks": {
+        "text_KHeH3g": {
+          "type": "text",
+          "settings": {
+            "text": "Instant Pain Relief",
+            "link": ""
+          }
+        },
+        "text_xMfCTa": {
+          "type": "text",
+          "settings": {
+            "text": "Guaranteed Or Your Money Back 🤝",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_KHeH3g",
+        "text_xMfCTa"
+      ],
+      "settings": {
+        "color_scheme": "scheme-5",
+        "gap": 1,
+        "scroll_direction": "reverse",
+        "scroll_speed": "slow",
+        "animation_style": "pause_on_hover",
+        "font_style": "header",
+        "font_size": 100
+      }
+    },
+    "section_media_with_content_Abp4Pd": {
+      "type": "section-media-with-content",
+      "blocks": {
+        "header_a6zNxN": {
+          "type": "header",
+          "settings": {
+            "header": "Why Choose Pain Be Gone™",
+            "header_tag": "h2",
+            "show_in_front_of_accent_image": true,
+            "override_default_styles": false,
+            "override_font_size": 0
+          }
+        },
+        "collapsible_row_jN7gmY": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Fast-Absorbing Formula.",
+            "row_content": "<p>Goes on smooth and sinks in quickly with no greasy residue, so you can get on with your day — pain-free and mess-free.</p>",
+            "page": "",
+            "open_tab": true,
+            "show_in_front_of_accent_image": true,
+            "override_default_styles": false,
+            "override_header_font_size": 0,
+            "override_content_font_size": 0
+          }
+        },
+        "collapsible_row_KXmjfk": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Your Go-To Daily Essential.",
+            "row_content": "<p>Whether you're recovering from a tough workout or dealing with everyday tension, Pain Be Gone is the natural remedy you’ll reach for again and again.</p>",
+            "page": "",
+            "open_tab": false,
+            "show_in_front_of_accent_image": true,
+            "override_default_styles": false,
+            "override_header_font_size": 0,
+            "override_content_font_size": 0
+          }
+        },
+        "collapsible_row_JbWdgk": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Smells Like Nature, Not Chemicals.",
+            "row_content": "<p>Light, natural scent from essential oils — refreshing, not overpowering.</p>",
+            "page": "",
+            "open_tab": false,
+            "show_in_front_of_accent_image": true,
+            "override_default_styles": false,
+            "override_header_font_size": 0,
+            "override_content_font_size": 0
+          }
+        }
+      },
+      "block_order": [
+        "header_a6zNxN",
+        "collapsible_row_jN7gmY",
+        "collapsible_row_KXmjfk",
+        "collapsible_row_JbWdgk"
+      ],
+      "name": "t:sections.media-with-content.presets.name",
+      "settings": {
+        "image_dt": "shopify://shop_images/Untitled_design_7.jpg",
+        "autoplay_video": true,
+        "image_position": "right",
+        "image_width": "50%",
+        "show_background_shape": false,
+        "background_shape_color": "contrast",
+        "background_shape_style": "outline",
+        "background_shape_top": 30,
+        "background_shape_right": 50,
+        "background_shape_bottom": 60,
+        "background_shape_left": 60,
+        "full_width_layout": false,
+        "show_top_divider": false,
+        "divider_color_scheme": "",
+        "color_scheme": "",
+        "show_accent_image": false,
+        "accent_horizontal_anchor": 0,
+        "accent_vertical_anchor": 0,
+        "accent_size": 30,
+        "hide_accent_on_mobile": true,
+        "accent_cover": false
+      }
+    },
+    "e888c031-5adb-4ec1-a682-604672a8da7c": {
+      "type": "section-reviews",
+      "blocks": {
+        "template--15551676481715__e888c031-5adb-4ec1-a682-604672a8da7c-16781417510a66e548-0": {
+          "type": "review",
+          "settings": {
+            "stars": 5,
+            "quote": "<p><em>\"</em>I have instant relief from muscle pain within seconds of applying the Pain Be Gone! This works better that a majority of products that I have tried and it is comparable to an ointment that I was getting from my Acupuncturist only that bottle was tiny and much more expensive<em>\"</em></p>",
+            "reviewer_name": "~ Maria A.,",
+            "show_in_front_of_accent_image": true
+          }
+        },
+        "template--15551676481715__e888c031-5adb-4ec1-a682-604672a8da7c-16781417510a66e548-2": {
+          "type": "review",
+          "settings": {
+            "stars": 5,
+            "quote": "<p><em>\"</em>I don’t use topical cream for pain, but my husband does. He’s tried them all! I happened to come across a small tube of this at our local golf course. I figured it couldn’t hurt to try it, since nothing else seemed to be working for him. He absolutely swears by this. Highly recommend!<em>\"</em></p>",
+            "reviewer_name": "~ Kelly B.",
+            "show_in_front_of_accent_image": true
+          }
+        },
+        "a432354b-7a5e-4853-ab52-0af736d4d4d1": {
+          "type": "review",
+          "settings": {
+            "stars": 5,
+            "quote": "<p><em>\"</em>I have used prescription I have used other natural remedies nothing works as well and is priced right as the Pain be gone and long-lasting use most everywhere<em>\"</em></p>",
+            "reviewer_name": "~ Shirley S.",
+            "show_in_front_of_accent_image": true
+          }
+        }
+      },
+      "block_order": [
+        "template--15551676481715__e888c031-5adb-4ec1-a682-604672a8da7c-16781417510a66e548-0",
+        "template--15551676481715__e888c031-5adb-4ec1-a682-604672a8da7c-16781417510a66e548-2",
+        "a432354b-7a5e-4853-ab52-0af736d4d4d1"
+      ],
+      "settings": {
+        "title": "Real Results.",
+        "header_tag": "h2",
+        "text": "",
+        "star_color": "#d6a468",
+        "columns_desktop": 3,
+        "layout_desktop": "grid",
+        "columns_mobile": "default",
+        "layout_mobile": "grid",
+        "show_top_divider": false,
+        "divider_color_scheme": "scheme-6",
+        "color_scheme": "default",
+        "show_accent_image": false,
+        "accent_horizontal_anchor": 0,
+        "accent_vertical_anchor": 0,
+        "accent_size": 30,
+        "hide_accent_on_mobile": true,
+        "accent_cover": false,
+        "override_default_styles": false,
+        "override_space_above": 0,
+        "override_space_below": 0,
+        "override_header_font_size": 0,
+        "override_text_font_size": 0,
+        "override_quote_font_size": 0,
+        "override_name_font_size": 0
+      }
+    }
+  },
+  "order": [
+    "pagefly_section_cqdLGP",
+    "section_content_APn9qH",
+    "section_product_features_bxiKd9",
+    "section_horizontally_scrolling_content_Up4cdG",
+    "section_media_with_content_Abp4Pd",
+    "e888c031-5adb-4ec1-a682-604672a8da7c"
+  ]
+}

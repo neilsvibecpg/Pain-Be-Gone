@@ -1,0 +1,102 @@
+{% doc %}
+  @prompt
+    Simple control padding section
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-padding-control-{{ ai_gen_id }} {
+    padding-top: {{ block.settings.padding_top }}px;
+    padding-right: {{ block.settings.padding_right }}px;
+    padding-bottom: {{ block.settings.padding_bottom }}px;
+    padding-left: {{ block.settings.padding_left }}px;
+    background-color: {{ block.settings.background_color }};
+  }
+
+  .ai-padding-control__content-{{ ai_gen_id }} {
+    max-width: 100%;
+  }
+{% endstyle %}
+
+<div class="ai-padding-control-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-padding-control__content-{{ ai_gen_id }}">
+    {{ block.settings.content }}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Padding control",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Content",
+      "default": "<p>Add your content here. Use the padding settings below to control spacing.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Top",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_right",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Right",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Bottom",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_left",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "label": "Left",
+      "default": 20
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Padding control"
+    }
+  ]
+}
+{% endschema %}

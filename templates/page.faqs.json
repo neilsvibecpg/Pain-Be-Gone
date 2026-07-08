@@ -1,0 +1,150 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_top_divider": false,
+        "divider_color_scheme": "",
+        "color_scheme": "default"
+      }
+    },
+    "section_faq_Fda7ga": {
+      "type": "section-faq",
+      "blocks": {
+        "group_heading_bRVYi7": {
+          "type": "group-heading",
+          "settings": {
+            "heading": "Product questions"
+          }
+        },
+        "collapsible_row_maAkax": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "What is this product and how does it work?",
+            "row_content": "<p>It’s a plant‑based muscle rub combining Arnica Montana, menthol, peppermint, eucalyptus, rosemary, camphor bark, pine, lemon peel, and wintergreen oils. It delivers a dual cooling and warming (icy‑hot) sensation to soothe sore, achy muscles and support circulation.</p>",
+            "page": "",
+            "open_tab": true
+          }
+        },
+        "collapsible_row_m448Pd": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "What types of pain or discomfort is it intended for?",
+            "row_content": "<p>It's designed to relieve muscle and joint pain from sprains, strains, arthritis or bruising. It’s also commonly used for tension in neck, shoulders, back, legs, and feet, and even congestion, headaches or growing pains.</p>",
+            "page": "",
+            "open_tab": false
+          }
+        },
+        "collapsible_row_JizCUr": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "How do I apply it and how often?",
+            "row_content": "<p>Massage a small amount into affected areas such as chest, neck, temples, calves, or thighs. Use up to<strong>3–4 times per day</strong>as needed.</p>",
+            "page": "",
+            "open_tab": false
+          }
+        },
+        "collapsible_row_xdr99B": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "How long before I feel relief, and how long does it last?",
+            "row_content": "<p>Many users report feeling relief within minutes thanks to the cooling then warming action; effects may last from under an hour to several hours depending on severity of discomfort.</p>",
+            "page": "",
+            "open_tab": false
+          }
+        },
+        "collapsible_row_9aWihC": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Is it safe for sensitive skin or fragrance‑sensitive users?",
+            "row_content": "<p>The product is unscented in terms of added fragrances—relying solely on natural essential oils. There’s no paraben, sulfates, or artificial fragrance, though the plant oils do have a natural scent. Some users may find the warming effect strong, particularly on sensitive skin.</p>",
+            "page": "",
+            "open_tab": false
+          }
+        },
+        "group_heading_ipfmhx": {
+          "type": "group-heading",
+          "settings": {
+            "heading": "Shipping & returns"
+          }
+        },
+        "collapsible_row_RPAEmE": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "How much is shipping?",
+            "row_content": "<p>Shipping is FREE on orders over $50.</p>",
+            "page": "",
+            "open_tab": false
+          }
+        },
+        "collapsible_row_UwmQgD": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Do you ship internationally?",
+            "row_content": "<p>We ship to Canada and the United States. Input your postal or zip code in our checkout to see your shipping rates.</p>",
+            "page": "",
+            "open_tab": false
+          }
+        },
+        "collapsible_row_HUrjXV": {
+          "type": "collapsible-row",
+          "settings": {
+            "heading": "Do you accept returns?",
+            "row_content": "<p>We offer a money-back guarantee. If you're not satisfied with your purchase, we will refund you.</p>",
+            "page": "",
+            "open_tab": false
+          }
+        }
+      },
+      "block_order": [
+        "group_heading_bRVYi7",
+        "collapsible_row_maAkax",
+        "collapsible_row_m448Pd",
+        "collapsible_row_JizCUr",
+        "collapsible_row_xdr99B",
+        "collapsible_row_9aWihC",
+        "group_heading_ipfmhx",
+        "collapsible_row_RPAEmE",
+        "collapsible_row_UwmQgD",
+        "collapsible_row_HUrjXV"
+      ],
+      "settings": {
+        "header": "Frequently asked questions",
+        "header_tag": "h2",
+        "text": "<p>If you can't find the answer to your question below, please feel free to <a href=\"/pages/contact\" title=\"Contact\">reach out</a>!</p>",
+        "show_sidebar": true,
+        "show_top_divider": false,
+        "divider_color_scheme": "scheme-2",
+        "color_scheme": "scheme-1",
+        "show_accent_image": false,
+        "accent_horizontal_anchor": 0,
+        "accent_vertical_anchor": 0,
+        "accent_size": 30,
+        "hide_accent_on_mobile": true,
+        "accent_cover": false,
+        "override_default_styles": false,
+        "override_space_above": 0,
+        "override_space_below": 0,
+        "override_header_font_size": 0,
+        "override_text_font_size": 0,
+        "override_group_heading_font_size": 0,
+        "override_question_font_size": 0,
+        "override_answer_font_size": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_faq_Fda7ga"
+  ]
+}
